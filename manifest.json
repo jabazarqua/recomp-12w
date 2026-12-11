@@ -1,0 +1,16 @@
+{
+  "name": "12 კვირა · რექომპი და ძალა",
+  "short_name": "ვარჯიში",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
